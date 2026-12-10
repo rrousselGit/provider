@@ -1,3 +1,7 @@
+## Unreleased patch
+
+- Require Dart 3.0 or later.
+
 ## 6.1.5+1 - 2025-08-19
 
 Updated Discord link.
