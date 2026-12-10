@@ -8,7 +8,7 @@ import 'package:provider_devtools_extension/src/instance_viewer/instance_details
 import 'package:provider_devtools_extension/src/instance_viewer/instance_providers.dart';
 import 'package:provider_devtools_extension/src/provider_list.dart';
 import 'package:provider_devtools_extension/src/provider_nodes.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
 

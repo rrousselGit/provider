@@ -11,7 +11,7 @@ import 'package:devtools_app_shared/service.dart';
 import 'package:devtools_app_shared/ui.dart';
 import 'package:devtools_app_shared/utils.dart';
 import 'package:flutter/foundation.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
@@ -623,7 +623,7 @@ class _Expandable extends StatelessWidget {
             builder: (context, angle, _) {
               return Transform.rotate(
                 angle: angle,
-                child: Icon(
+                child: const Icon(
                   Icons.expand_more,
                   size: defaultIconSize,
                 ),
