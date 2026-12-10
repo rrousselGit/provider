@@ -1,4 +1,4 @@
-## Unreleased
+## Unreleased patch
 
 - Require Dart 3.0 or later.
 
