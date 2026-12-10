@@ -1,4 +1,4 @@
-## Unreleased patch
+## 6.1.6 - 2026-12-10
 
 - Require Dart 3.0 or later.
 
@@ -557,3 +557,4 @@ Fixed typo in the error message of `ProviderNotFoundException`
 - [BuildContext] is now passed to `valueBuilder` callback
 
 [buildcontext]: https://api.flutter.dev/flutter/widgets/BuildContext-class.html
+
