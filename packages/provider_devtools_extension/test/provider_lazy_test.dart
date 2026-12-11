@@ -1,9 +1,9 @@
 @TestOn('browser')
 import 'package:devtools_app_shared/ui.dart' show IdeTheme;
 import 'package:devtools_app_shared/utils.dart' show setGlobal;
-import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:provider_devtools_extension/src/instance_viewer/instance_details.dart';
 import 'package:provider_devtools_extension/src/instance_viewer/instance_providers.dart';
 import 'package:provider_devtools_extension/src/provider_nodes.dart';
